@@ -1,0 +1,1 @@
+import "./globals.css";export const metadata={title:"NYT Money Agent",description:"Etsi, tarkista ja toimi"};export default function Layout({children}){return <html lang="fi"><body>{children}</body></html>}
